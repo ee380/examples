@@ -1,0 +1,17 @@
+{
+  "name": "netlify-astro-motion",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "astro-dev",
+      "command": "npm run dev -- --host 0.0.0.0",
+      "description": "Astro dev server (http://localhost:4321) with hot module reloading."
+    }
+  ],
+  "ports": [
+    {
+      "name": "astro-dev",
+      "port": 4321
+    }
+  ]
+}
